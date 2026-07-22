@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[76417,["/geeta_dubey/_next/static/chunks/100-ixjmcjfc7.js","/geeta_dubey/_next/static/chunks/2nroky5w67gon.js"],"ViewportBoundary"]
+3:I[76417,["/geeta_dubey/_next/static/chunks/100-ixjmcjfc7.js","/geeta_dubey/_next/static/chunks/2nroky5w67gon.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Career Alchemy | Transforming Potential into Purpose"}],["$","meta","1",{"name":"description","content":"Career Alchemy by Geeta Dubey"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"PrfRJ7_J927UDyGPOKKba"}
